@@ -20,6 +20,8 @@
 |VarText|変数文字。ユーザー名など、表示の際に切り替わる文字|Name|
 |ListView|リストの表示部分|ListView|
 |ListViewItem|リスト表示の際の、１要素|ListViewItem|
+|InputText|ユーザーが編集可能なテキスト|Input|
+|Checkbox|チェックボックス|Checkbox|
 |Panel|表示には影響しない、グルーピングのためのComponent|Panel|
 
 ## 推測ルール
@@ -67,6 +69,13 @@
 * レイヤー名に, listitem, list_item, list_view_item, listviewitemのいずれかを含む
 * ListViewの子要素のPanelコンポーネントの一番最初のPanel(ListViewItem以外のPanelコンポーネントは削除されます)
 
+### InputText
+
+レイヤー名に input, inputtext, input_text, textarea, text_area, 入力 のいずれかを含む
+
+### Checkbox
+
+レイヤー名に checkbox,チェックボックス のいずれかを含む
 
 ### Panel
 
