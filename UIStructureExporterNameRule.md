@@ -1,5 +1,11 @@
 # UI structure exporterのレイヤーの名前付けルール
 
+出力対象は
+
+    {わかりやすい名前(日本語可)@{ファイル名}
+
+の名前の付いたレイヤーだけになります。
+
 ## Componentの種類
 
 レイヤーの名前などから、構造のComponentの種類の推測が行われます。Componentの種類は以下の通りです。
@@ -8,12 +14,12 @@
 |:--|:--|
 |Image|画像|
 |Text|固定文字|
-|Panel|表示には影響しない、グルーピングのためのComponent|
 |Button|ボタン|
 |VarImage|変数画像。ユーザーサムネイルなど、表示の際に切り替わる画像|
 |VarText|変数文字。ユーザー名など、表示の際に切り替わる文字|
 |ListView|リストの表示部分|
 |ListViewItem|リスト表示の際の、１要素|
+|Panel|表示には影響しない、グルーピングのためのComponent|
 
 ## 推測ルール
 
@@ -21,15 +27,12 @@
 
 ### Image
 
-特に推測ルールに該当しないArtLayer
+特に推測ルールに該当しないArtLayerとLayerSet
 
 ### Text
 
 他に推測ルールに該当しないTextLayer
 
-### Panel
-
-特に推測ルールに該当しないLayerSet
 
 ### Button
 
@@ -63,4 +66,8 @@
 * レイヤー名に, listitem, list_item, list_view_item, listviewitemのいずれかを含む
 * ListViewの子要素のPanelコンポーネントの一番最初のPanel(ListViewItem以外のPanelコンポーネントは削除されます)
 
+
+### Panel
+
+レイヤー名に panel,パネルのいずれかを含む
 
