@@ -11,16 +11,16 @@
 
 レイヤーの名前などから、構造のComponentの種類の推測が行われます。Componentの種類は以下の通りです。
 
-|種類|説明|
-|:--|:--|
-|Image|画像|
-|Text|固定文字|
-|Button|ボタン|
-|VarImage|変数画像。ユーザーサムネイルなど、表示の際に切り替わる画像|
-|VarText|変数文字。ユーザー名など、表示の際に切り替わる文字|
-|ListView|リストの表示部分|
-|ListViewItem|リスト表示の際の、１要素|
-|Panel|表示には影響しない、グルーピングのためのComponent|
+|種類|説明|推奨名前末尾|
+|:--|:--|:--|
+|Image|画像||
+|Text|固定文字||
+|Button|ボタン|Button|
+|VarImage|変数画像。ユーザーサムネイルなど、表示の際に切り替わる画像|Thumbnail|
+|VarText|変数文字。ユーザー名など、表示の際に切り替わる文字|Name|
+|ListView|リストの表示部分|ListView|
+|ListViewItem|リスト表示の際の、１要素|ListViewItem|
+|Panel|表示には影響しない、グルーピングのためのComponent|Panel|
 
 ## 推測ルール
 
