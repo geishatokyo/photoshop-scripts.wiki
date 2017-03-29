@@ -10,6 +10,8 @@
 
     同意@agree?type=Button
 
+※TextLayerには、名前をつける必要は無いです。VarTextにしたいものには付けてもらえると助かります。
+
 ## Componentの種類
 
 レイヤーの名前などから、構造のComponentの種類の推測が行われます。Componentの種類は以下の通りです。
