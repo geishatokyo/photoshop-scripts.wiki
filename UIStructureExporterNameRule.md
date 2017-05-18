@@ -6,6 +6,7 @@
 
 の名前の付いたレイヤーだけになります。
 また、名前から多くの情報を取得するので、丁寧にレイヤー名をつけて下さい。<br />
+名前は全て英数字で、スネークケース(_で区切った名前)にしてください。<br />
 また、以下のようにtypeのオプションでComponentの種類の指定も可能です。
 
     同意@agree?type=Button
@@ -19,15 +20,16 @@
 |種類|説明|推奨名前末尾|
 |:--|:--|:--|
 |Image|画像||
-|Text|固定文字||
-|Button|ボタン|Button|
-|VarImage|変数画像。ユーザーサムネイルなど、表示の際に切り替わる画像|Thumbnail|
-|VarText|変数文字。ユーザー名など、表示の際に切り替わる文字|Name|
-|ListView|リストの表示部分|ListView|
-|ListViewItem|リスト表示の際の、１要素|ListViewItem|
+|Text|固定文字|(そもそも@すら付けるなくて大丈夫です)|
+|Button|ボタン|_button|
+|VarImage|変数画像。ユーザーサムネイルなど、表示の際に切り替わる画像|_thumb|
+|VarText|変数文字。ユーザー名など、表示の際に切り替わる文字||
+|ListView|リストの表示部分|_list_view|
+|ListViewItem|リスト表示の際の、１要素|_list_view_item|
 |InputText|ユーザーが編集可能なテキスト|Input|
-|Checkbox|チェックボックス|Checkbox|
-|Panel|表示には影響しない、グルーピングのためのComponent|Panel|
+|Checkbox|チェックボックス|_checkbox|
+|Prefab|共有Prefabを読み込む|_prefab|
+|Panel|表示には影響しない、グルーピングのためのComponent|_panel,_group|
 
 ## 推測ルール
 
@@ -44,45 +46,42 @@
 
 ### Button
 
-レイヤーの名前に、button, ボタン, btnいずれかが含まれている場合にButtonになります。
+名前が、button, ボタン, btnいずれかで終わる
 
 
 ### VarImage
 
 以下の3つのルールのいずれかを満たす場合ImageコンポーネントがVarImageになります。
 
-* レイヤーの名前が、thumb, thumbnailのいずれかで終わる
+* 名前が、thumb, thumbnailのいずれかで終わる
 * １辺が概ね画面の縦の15分の1以上の、正方形のImageコンポーネント
-* レイヤーの名前に、varimage, var_image, variable, 変数のいずれかの文字列が含まれる
 
 ### VarText
 
 以下の3つのルールのいずれかを満たす場合TextコンポーネントがVarTextになります。
 
-* レイヤーの名前が、name, 名前, 名のいずれかで終わる
 * 横に連続で並んだTextコンポーネントの内、右側のTextコンポーネント
-* レイヤーの名前に、vartext, var_text, variable, 変数のいずれかの文字列が含まれる
+* 名前が、name, 名前, 名のいずれかで終わる
 
 ### ListView
 
-レイヤーの名前に、listview, list_view, list, リストのいずれかの文字列が含まれる
+レイヤーの名前に、listview, list_view, list, リストのいずれかで終わる
 
 ### ListViewItem
 
 以下の2つのルールのいずれかを満たす場合
 
-* レイヤー名に, listitem, list_item, list_view_item, listviewitemのいずれかを含む
-* ListViewの子要素のPanelコンポーネントの一番最初のPanel(ListViewItem以外のPanelコンポーネントは削除されます)
+* 名前がlistitem, list_item, list_view_item, listviewitemのいずれかで終わる
 
 ### InputText
 
-レイヤー名に input, inputtext, input_text, textarea, text_area, 入力 のいずれかを含む
+名前が input, inputtext, input_text, textarea, text_area, 入力 のいずれかを含む
 
 ### Checkbox
 
-レイヤー名に checkbox,チェックボックス のいずれかを含む
+名前が checkbox,チェックボックス のいずれかで終わる。
 
 ### Panel
 
-レイヤー名に panel,パネルのいずれかを含む
+名前が panel,パネル,groupのいずれかで終わる
 
