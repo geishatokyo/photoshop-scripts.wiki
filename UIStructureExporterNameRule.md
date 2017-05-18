@@ -30,7 +30,7 @@
 |VarText|変数文字。ユーザー名など、表示の際に切り替わる文字||
 |ListView|リストの表示部分|_list_view|
 |ListViewItem|リスト表示の際の、１要素|_list_view_item|
-|InputText|ユーザーが編集可能なテキスト|Input|
+|InputText|ユーザーが編集可能なテキスト|_input|
 |Checkbox|チェックボックス|_checkbox|
 |Prefab|共有Prefabを読み込む|_prefab|
 |Panel|表示には影響しない、グルーピングのためのComponent|_panel,_group|
